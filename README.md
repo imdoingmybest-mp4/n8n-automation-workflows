@@ -137,6 +137,5 @@ Active — continuously maintained and improved as part of a personal automation
 ## Disclaimer
 
 All workflows have been sanitized to protect credentials, private identifiers, and business identities. This repository is intended for educational and professional portfolio purposes.
-## Automation Architecture
 
 
