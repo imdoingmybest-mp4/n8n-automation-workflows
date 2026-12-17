@@ -118,3 +118,23 @@ Active — continuously maintained and improved as part of a personal automation
 ## Disclaimer
 
 All workflows have been sanitized to protect credentials, private identifiers, and business identities. This repository is intended for educational and professional portfolio purposes.
+## Automation Architecture
+
+```mermaid
+flowchart TD
+    A[Scheduled Trigger] --> B[n8n Workflow Engine]
+
+    B --> C[Local Processing API]
+    B --> D[Anthropic Claude API]
+
+    D --> E[JavaScript Metadata Processing]
+    E --> C
+
+    C --> F[Local Media Storage]
+    F --> G[Read Media Files]
+    G --> H[YouTube Data API]
+    I[OAuth 2.0 Credentials] -.-> H
+
+    H --> J[Scheduled Publishing]
+    H --> K[File Archiving]
+```
